@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Expert fountain pen cleaning, nib tuning, restoration and repair.">
+<meta name="theme-color" content="#09271b">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nib &amp; Co. — Fountain Pen Atelier">
+<meta property="og:description" content="Give your pen another chapter.">
+<title>Nib &amp; Co. — Fountain Pen Repair Studio</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="./">NIB <span>&amp;</span> CO.</a>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#models">Models</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#process">How it works</a>
+    <a href="#booking">Book a repair</a>
+    <a class="account" data-account href="login.html">Log in</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <span class="eyebrow">Bespoke Fountain Pen Atelier</span>
+      <h1>Give your pen another chapter.</h1>
+      <p>Precision cleaning, nib tuning, and sympathetic restoration for modern daily writers and cherished vintage instruments.</p>
+      <div class="actions">
+        <a class="btn" href="#booking">Request a repair</a>
+        <a class="btn secondary" href="#services">Explore services</a>
+      </div>
+      <div class="hero-badges">
+        <span><strong>No upfront charge</strong> — estimate approved first</span>
+        <span><strong>Modern &amp; vintage</strong> — piston, lever &amp; converter</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img class="art" src="images/hero.svg" alt="Two classic fountain pens">
+    </div>
+  </section>
+
+  <section class="section intro"><h2>Where every pen finds its perfect flow.</h2><p>A fountain pen is a small machine of slit, feed and seal. Dried ink, a bent tine or a tired sac can silence it. We look for the cause first, then do only the work your pen needs.</p>
+<ul><li><b>Careful handling</b>Materials are checked before any water or ultrasonic work.</li><li><b>Clear estimates</b>Nothing is charged or repaired without your approval.</li><li><b>Tested on paper</b>Each pen is written with before it goes back.</li></ul></section>
+  <section class="section" id="services">
+    <div class="section-head">
+      <span class="eyebrow">Atelier Services</span>
+      <h2>Repair &amp; tuning services</h2>
+      <p>Select as many services as you need to attach them directly to your request. We confirm all pricing before any work begins.</p>
+    </div>
+
+    <div class="chips" role="group" aria-label="Filter services">
+      <button type="button" class="chip" data-filter="All" aria-pressed="true">All services</button>
+      <button type="button" class="chip" data-filter="Cleaning">Cleaning</button>
+      <button type="button" class="chip" data-filter="Nib">Nib work</button>
+      <button type="button" class="chip" data-filter="Filling">Filling system</button>
+      <button type="button" class="chip" data-filter="Body">Body &amp; trim</button>
+    </div>
+
+    <div class="services">
+      <label class="service" data-cat="Cleaning">
+        <div>
+          <img src="images/nib.svg" alt="" loading="lazy">
+          <div class="service-meta">Cleaning</div>
+          <h3>Deep clean</h3>
+          <p>Thoroughly flush dried ink and pigment residue from the nib, feed, and section.</p>
+        </div>
+        <span class="pick"><input type="checkbox" name="service" value="Deep clean" form="repairForm"> Add to request</span>
+      </label>
+
+      <label class="service" data-cat="Cleaning">
+        <div>
+          <img src="images/ink.svg" alt="" loading="lazy">
+          <div class="service-meta">Cleaning</div>
+          <h3>Ultrasonic clean</h3>
+          <p>Gentle acoustic bath for stubborn deposits on water-safe modern components.</p>
+        </div>
+        <span class="pick"><input type="checkbox" name="service" value="Ultrasonic clean" form="repairForm"> Add to request</span>
+      </label>
+
+      <label class="service" data-cat="Nib">
+        <div>
+          <img src="images/nib.svg" alt="" loading="lazy">
+          <div class="service-meta">Nib Work</div>
+          <h3>Nib tuning</h3>
+          <p>Eliminate scratchiness and optimize ink flow for an effortless glide across paper.</p>
+        </div>
+        <span class="pick"><input type="checkbox" name="service" value="Nib tuning" form="repairForm"> Add to request</span>
+      </label>
+
+      <label class="service" data-cat="Nib">
+        <div>
+          <img src="images/nib.svg" alt="" loading="lazy">
+          <div class="service-meta">Nib Work</div>
+          <h3>Nib alignment</h3>
+          <p>Microscopic realignment of sprung or uneven tines for consistent line delivery.</p>
+        </div>
+        <span class="pick"><input type="checkbox" name="service" value="Nib alignment" form="repairForm"> Add to request</span>
+      </label>
+
+      <label class="service" data-cat="Nib">
+        <div>
+          <img src="images/nib.svg" alt="" loading="lazy">
+          <div class="service-meta">Nib Work</div>
+          <h3>Nib grinding</h3>
+          <p>Custom tipping reshape to crisp fine, cursive italic, or smooth everyday stub.</p>
+        </div>
+        <span class="pick"><input type="checkbox" name="service" value="Nib grinding" form="repairForm"> Add to request</span>
+      </label>
+
+      <label class="service" data-cat="Nib">
+        <div>
+          <img src="images/set.svg" alt="" loading="lazy">
+          <div class="service-meta">Nib Work</div>
+          <h3>Nib replacement</h3>
+          <p>Source and fit a compatible replacement nib unit, subject to part availability.</p>
+        </div>
+        <span class="pick"><input type="checkbox" name="service" value="Nib replacement" form="repairForm"> Add to request</span>
+      </label>
+
+      <label class="service" data-cat="Filling">
+        <div>
+          <img src="images/demonstrator.svg" alt="" loading="lazy">
+          <div class="service-meta">Filling System</div>
+          <h3>Piston service</h3>
+          <p>Disassemble, clean, reseal, and lubricate stiff or leaking piston mechanisms.</p>
+        </div>
+        <span class="pick"><input type="checkbox" name="service" value="Piston service" form="repairForm"> Add to request</span>
+      </label>
+
+      <label class="service" data-cat="Filling">
+        <div>
+          <img src="images/vintage.svg" alt="" loading="lazy">
+          <div class="service-meta">Filling System</div>
+          <h3>Sac replacement</h3>
+          <p>Fresh latex or silicone ink sacs fitted with shellac for vintage lever and button fillers.</p>
+        </div>
+        <span class="pick"><input type="checkbox" name="service" value="Sac replacement" form="repairForm"> Add to request</span>
+      </label>
+
+      <label class="service" data-cat="Filling">
+        <div>
+          <img src="images/pocket.svg" alt="" loading="lazy">
+          <div class="service-meta">Filling System</div>
+          <h3>Converter fitting</h3>
+          <p>Match, seat, and pressure-test a reliable converter for cartridge-style pens.</p>
+        </div>
+        <span class="pick"><input type="checkbox" name="service" value="Converter fitting" form="repairForm"> Add to request</span>
+      </label>
+
+      <label class="service" data-cat="Body">
+        <div>
+          <img src="images/classic.svg" alt="" loading="lazy">
+          <div class="service-meta">Body &amp; Trim</div>
+          <h3>Crack assessment</h3>
+          <p>Detailed inspection of hairline cap, barrel, and section threads for structural stability.</p>
+        </div>
+        <span class="pick"><input type="checkbox" name="service" value="Crack assessment" form="repairForm"> Add to request</span>
+      </label>
+
+      <label class="service" data-cat="Body">
+        <div>
+          <img src="images/set.svg" alt="" loading="lazy">
+          <div class="service-meta">Body &amp; Trim</div>
+          <h3>Clip and trim repair</h3>
+          <p>Tighten loose pocket clips, cap bands, and finials without marring delicate finishes.</p>
+        </div>
+        <span class="pick"><input type="checkbox" name="service" value="Clip and trim repair" form="repairForm"> Add to request</span>
+      </label>
+
+      <label class="service" data-cat="Body">
+        <div>
+          <img src="images/vintage.svg" alt="" loading="lazy">
+          <div class="service-meta">Body &amp; Trim</div>
+          <h3>Vintage restoration</h3>
+          <p>Complete mechanical overhaul and gentle hand-polishing to bring heirlooms back to life.</p>
+        </div>
+        <span class="pick"><input type="checkbox" name="service" value="Vintage restoration" form="repairForm"> Add to request</span>
+      </label>
+    </div>
+  </section>
+
+  <section class="section alt" id="models">
+    <div class="section-head">
+      <span class="eyebrow">Supported Instruments</span>
+      <h2>Find your pen</h2>
+      <p>Tap a model below to populate your repair form automatically. Don't see yours? Type any brand or model directly in the form.</p>
+    </div>
+
+    <div class="search-wrap">
+      <input id="search" type="search" placeholder="Search brand or model (e.g. Lamy 2000, Parker 51)..." aria-label="Search models">
+    </div>
+
+    <div class="chips">
+      <button type="button" class="chip" data-model="Pilot Metropolitan">Pilot Metropolitan</button>
+      <button type="button" class="chip" data-model="Pilot Custom 74">Pilot Custom 74</button>
+      <button type="button" class="chip" data-model="Pilot Custom 823">Pilot Custom 823</button>
+      <button type="button" class="chip" data-model="Pilot Vanishing Point">Pilot Vanishing Point</button>
+      <button type="button" class="chip" data-model="Pilot E95s">Pilot E95s</button>
+      <button type="button" class="chip" data-model="Lamy Safari">Lamy Safari</button>
+      <button type="button" class="chip" data-model="Lamy AL-star">Lamy AL-star</button>
+      <button type="button" class="chip" data-model="Lamy 2000">Lamy 2000</button>
+      <button type="button" class="chip" data-model="Lamy Studio">Lamy Studio</button>
+      <button type="button" class="chip" data-model="Parker 51">Parker 51</button>
+      <button type="button" class="chip" data-model="Parker Vacumatic">Parker Vacumatic</button>
+      <button type="button" class="chip" data-model="Parker Sonnet">Parker Sonnet</button>
+      <button type="button" class="chip" data-model="Parker Duofold">Parker Duofold</button>
+      <button type="button" class="chip" data-model="Parker Jotter">Parker Jotter</button>
+      <button type="button" class="chip" data-model="Sheaffer Snorkel">Sheaffer Snorkel</button>
+      <button type="button" class="chip" data-model="Sheaffer Balance">Sheaffer Balance</button>
+      <button type="button" class="chip" data-model="Sheaffer PFM">Sheaffer PFM</button>
+      <button type="button" class="chip" data-model="Sheaffer Targa">Sheaffer Targa</button>
+      <button type="button" class="chip" data-model="Pelikan M200">Pelikan M200</button>
+      <button type="button" class="chip" data-model="Pelikan M400">Pelikan M400</button>
+      <button type="button" class="chip" data-model="Pelikan M800">Pelikan M800</button>
+      <button type="button" class="chip" data-model="Pelikan M1000">Pelikan M1000</button>
+      <button type="button" class="chip" data-model="Montblanc 146">Montblanc 146</button>
+      <button type="button" class="chip" data-model="Montblanc 149">Montblanc 149</button>
+      <button type="button" class="chip" data-model="Montblanc Classique">Montblanc Classique</button>
+      <button type="button" class="chip" data-model="Sailor Pro Gear">Sailor Pro Gear</button>
+      <button type="button" class="chip" data-model="Sailor 1911">Sailor 1911</button>
+      <button type="button" class="chip" data-model="Platinum 3776 Century">Platinum 3776 Century</button>
+      <button type="button" class="chip" data-model="Platinum Preppy">Platinum Preppy</button>
+      <button type="button" class="chip" data-model="Platinum Plaisir">Platinum Plaisir</button>
+      <button type="button" class="chip" data-model="TWSBI Eco">TWSBI Eco</button>
+      <button type="button" class="chip" data-model="TWSBI Diamond 580">TWSBI Diamond 580</button>
+      <button type="button" class="chip" data-model="TWSBI Vac700R">TWSBI Vac700R</button>
+      <button type="button" class="chip" data-model="Waterman Expert">Waterman Expert</button>
+      <button type="button" class="chip" data-model="Waterman Carene">Waterman Carene</button>
+      <button type="button" class="chip" data-model="Waterman 52">Waterman 52</button>
+      <button type="button" class="chip" data-model="Kaweco Sport">Kaweco Sport</button>
+      <button type="button" class="chip" data-model="Kaweco Student">Kaweco Student</button>
+      <button type="button" class="chip" data-model="Visconti Homo Sapiens">Visconti Homo Sapiens</button>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <div class="section-head">
+      <span class="eyebrow">Studio Bench</span>
+      <h2>What we work on</h2>
+      <p>From everyday cartridge pens to century-old celluloid lever fillers, every instrument receives individual bench attention.</p>
+    </div>
+    <div class="services">
+      <figure class="gallery-card"><img src="images/classic.svg" alt="Classic pens" loading="lazy"><figcaption>Classic pens</figcaption></figure>
+      <figure class="gallery-card"><img src="images/vintage.svg" alt="Vintage fillers" loading="lazy"><figcaption>Vintage fillers</figcaption></figure>
+      <figure class="gallery-card"><img src="images/demonstrator.svg" alt="Demonstrators" loading="lazy"><figcaption>Demonstrators</figcaption></figure>
+      <figure class="gallery-card"><img src="images/pocket.svg" alt="Pocket pens" loading="lazy"><figcaption>Pocket pens</figcaption></figure>
+      <figure class="gallery-card"><img src="images/nib.svg" alt="Nib work" loading="lazy"><figcaption>Nib work</figcaption></figure>
+      <figure class="gallery-card"><img src="images/ink.svg" alt="Ink and flow" loading="lazy"><figcaption>Ink and flow</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="band" id="process">
+    <div>
+      <span class="eyebrow">Transparent Workflow</span>
+      <h2>Good repair starts with a good diagnosis.</h2>
+      <p>Tell us what is happening with your pen. We will review the issue, explain the next steps, and confirm any cost before repair work begins.</p>
+    </div>
+    <div class="steps"><div class="step"><b>1</b><div><strong>Send your request</strong><span>Tell us the pen and the problem.</span></div></div><div class="step"><b>2</b><div><strong>Inspection</strong><span>We examine nib, feed, filler and body.</span></div></div><div class="step"><b>3</b><div><strong>Estimate</strong><span>You receive the proposed work and cost.</span></div></div><div class="step"><b>4</b><div><strong>Your approval</strong><span>Work starts only when you agree.</span></div></div><div class="step"><b>5</b><div><strong>Restoration</strong><span>Cleaning, tuning and repair at the bench.</span></div></div><div class="step"><b>6</b><div><strong>Quality check</strong><span>We test filling, flow and writing.</span></div></div><div class="step"><b>7</b><div><strong>Return</strong><span>Your pen is packed and sent back.</span></div></div></div>
+  </section>
+
+  <section class="section alt">
+    <div class="faq-grid">
+      <div class="faq">
+        <span class="eyebrow">Booking &amp; Estimates</span>
+        <h3>Before you send your pen</h3><details><summary>Can vintage pens be restored?</summary><p>Often, yes. It depends on the condition and available parts, which we confirm after inspection.</p></details><details><summary>How long does a repair take?</summary><p>It depends on the work and parts. We give an expected time with your estimate.</p></details><details><summary>Which brands do you work on?</summary><p>Send us any brand or model. We confirm whether we can help before work begins.</p></details>
+        <details>
+          <summary>Do I need an account?</summary>
+          <p>No. You can send a request as a guest. With an account, your requests are saved so you can track live repair status and read studio replies.</p>
+        </details>
+        <details>
+          <summary>When will I know the cost?</summary>
+          <p>We inspect the issue and confirm the exact estimate with you before any repair work begins.</p>
+        </details>
+        <details>
+          <summary>What should I include?</summary>
+          <p>The brand and model if you know them, plus what happens when you write or fill the pen.</p>
+        </details>
+      </div>
+
+      <div class="faq">
+        <span class="eyebrow">Maintenance Guide</span>
+        <h3>Pen care</h3>
+        <details>
+          <summary>How often should I clean my pen?</summary>
+          <p>Flush with cool water whenever changing ink colors, and every 3 to 4 weeks during regular daily use.</p>
+        </details>
+        <details>
+          <summary>Can I use any ink?</summary>
+          <p>Use fountain pen ink only. India ink, calligraphy ink, and acrylic drawing inks will permanently clog the feed.</p>
+        </details>
+        <details>
+          <summary>How should I pack a pen for posting?</summary>
+          <p>Empty and flush all ink first, wrap the pen in soft padding inside a rigid tube or box, and ship with tracking.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="booking">
+    <div class="booking">
+      <div class="booking-copy">
+        <span class="eyebrow">Start a Repair</span>
+        <h2>Let's get your pen writing again.</h2>
+        <p>Fill in your details and describe the problem. Your request goes straight to our workbench, and we will reply with an estimate shortly.</p>
+        <div class="tip-box"><strong>Bench tip:</strong> Select any specific services above or tap your pen model to pre-fill this form automatically.</div>
+      </div>
+
+      <form id="repairForm" action="https://formsubmit.co/ajax/se303.op.2013@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New Fountain Pen Repair Request — Nib & Co.">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="true">
+        <input type="hidden" name="subject" value="New Fountain Pen Repair Request — Nib & Co.">
+        <input type="hidden" name="from_name" value="Nib & Co. Website">
+        <input type="hidden" name="_replyto" value="">
+        <input type="checkbox" name="botcheck" style="display: none;">
+
+        <label>Your name<input name="name" required placeholder="Jane Doe"></label>
+        <label>Email address<input name="email" type="email" required placeholder="you@example.com"></label>
+        <label>Pen brand<input name="brand" required placeholder="e.g. Parker"></label><label>Pen model<input name="model" required placeholder="e.g. 51, or Unknown"></label>
+        <label class="full">Preferred contact<select name="contact"><option>Email</option><option>Phone (add your number in the notes)</option></select></label>
+        <p class="notice" id="picked">No services selected. We will inspect and advise.</p>
+        <label class="full">What is the problem?<textarea name="problem" required placeholder="Describe the issue (e.g. skips on upstrokes, dried ink, stiff piston, loose converter)..."></textarea></label>
+        <label class="full">Additional notes (optional)<textarea name="notes" rows="2"></textarea></label>
+        <button class="btn" type="submit" id="submitBtn">Send repair request</button>
+        <p class="status" role="status" hidden></p>
+        <p class="notice">We reply to the email address you enter.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot"><div><b>Nib &amp; Co.</b><p>Fountain pen cleaning, nib work and restoration, with the estimate agreed first.</p></div>
+<nav aria-label="Footer"><a href="index.html#services">Services</a><a href="index.html#process">How it works</a><a href="index.html#booking">Request a repair</a></nav>
+<div><a href="mailto:se303.op.2013@gmail.com">se303.op.2013@gmail.com</a><a href="legal.html#privacy">Privacy policy</a><a href="legal.html#terms">Terms and conditions</a><p>© 2026 Nib &amp; Co.</p></div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "Nib & Co. — Fountain Pen Repair Studio",
+  "short_name": "Nib & Co.",
+  "description": "Expert fountain pen cleaning, nib tuning, restoration and repair.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f2e9",
+  "theme_color": "#143d2e",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

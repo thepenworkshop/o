@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#244c3b"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#c69b53" stroke-width="6" opacity="0.45"/>
+  <!-- Fountain Pen Nib -->
+  <path d="M256 96 L352 276 L312 372 L200 372 L160 276 Z" fill="#c69b53"/>
+  <path d="M256 96 L256 252" stroke="#18251f" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="256" cy="256" r="18" fill="#18251f"/>
+  <!-- Nib Collar -->
+  <rect x="192" y="384" width="128" height="28" rx="6" fill="#f5f2e9"/>
+</svg>

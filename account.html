@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Expert fountain pen cleaning, nib tuning, restoration and repair.">
+<meta name="theme-color" content="#143d2e">
+<title>My repairs — Nib &amp; Co.</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="./">NIB <span>&amp;</span> CO.</a>
+  <nav><a href="index.html#services">Services</a><a href="index.html#booking">Book a repair</a><a class="account" data-account href="login.html">Log in</a></nav>
+</header>
+<main class="narrow">
+  <p class="status" id="pageStatus" hidden></p>
+  <div id="account" hidden>
+    <span class="eyebrow">Repair Tracker</span>
+    <h1 id="welcome">My repairs</h1>
+    <div id="requests"></div>
+    <p style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px">
+      <a class="btn" href="index.html#booking">Request a repair</a>
+      <button class="btn secondary" id="signOut" type="button">Log out</button>
+    </p>
+    <h2>Change password</h2>
+    <form id="passwordForm">
+      <label>New password (8 or more characters)<input name="password" type="password" autocomplete="new-password" required minlength="8" placeholder="••••••••"></label>
+      <label>Confirm password<input name="confirm" type="password" autocomplete="new-password" required minlength="8" placeholder="••••••••"></label>
+      <button class="btn" type="submit">Save new password</button>
+      <p class="status" role="status" hidden></p>
+    </form>
+  </div>
+</main>
+<footer class="site-foot"><div><b>Nib &amp; Co.</b><p>Fountain pen cleaning, nib work and restoration, with the estimate agreed first.</p></div>
+<nav aria-label="Footer"><a href="index.html#services">Services</a><a href="index.html#process">How it works</a><a href="index.html#booking">Request a repair</a></nav>
+<div><a href="mailto:se303.op.2013@gmail.com">se303.op.2013@gmail.com</a><a href="legal.html#privacy">Privacy policy</a><a href="legal.html#terms">Terms and conditions</a><p>© 2026 Nib &amp; Co.</p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

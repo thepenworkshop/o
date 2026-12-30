@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Expert fountain pen cleaning, nib tuning, restoration and repair.">
+<meta name="theme-color" content="#143d2e">
+<title>Your account — Nib &amp; Co.</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="./">NIB <span>&amp;</span> CO.</a>
+  <nav><a href="index.html#services">Services</a><a href="index.html#booking">Book a repair</a><a class="account" data-account href="login.html">Log in</a></nav>
+</header>
+<main class="narrow">
+  <span class="eyebrow">Client Portal</span>
+  <h1>Your account</h1>
+  <p class="status error" id="pageStatus" hidden></p>
+  <div class="tabs">
+    <button type="button" data-tab="loginForm" aria-pressed="true">Log in</button>
+    <button type="button" data-tab="signupForm" aria-pressed="false">Create account</button>
+    <button type="button" data-tab="resetForm" aria-pressed="false">Forgot password</button>
+  </div>
+  <form id="loginForm">
+    <label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+    <label>Password<input name="password" type="password" autocomplete="current-password" required placeholder="••••••••"></label>
+    <button class="btn" type="submit">Log in</button>
+    <p class="status" role="status" hidden></p>
+  </form>
+  <form id="signupForm" hidden>
+    <label>Your name<input name="full_name" type="text" autocomplete="name" required placeholder="Jane Doe"></label>
+    <label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+    <label>New password (8 or more characters)<input name="password" type="password" autocomplete="new-password" required minlength="8" placeholder="••••••••"></label>
+    <label>Confirm password<input name="confirm" type="password" autocomplete="new-password" required minlength="8" placeholder="••••••••"></label>
+    <button class="btn" type="submit">Create account</button>
+    <p class="status" role="status" hidden></p>
+  </form>
+  <form id="resetForm" hidden>
+    <label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+    <button class="btn" type="submit">Send reset link</button>
+    <p class="status" role="status" hidden></p>
+  </form>
+</main>
+<footer class="site-foot"><div><b>Nib &amp; Co.</b><p>Fountain pen cleaning, nib work and restoration, with the estimate agreed first.</p></div>
+<nav aria-label="Footer"><a href="index.html#services">Services</a><a href="index.html#process">How it works</a><a href="index.html#booking">Request a repair</a></nav>
+<div><a href="mailto:se303.op.2013@gmail.com">se303.op.2013@gmail.com</a><a href="legal.html#privacy">Privacy policy</a><a href="legal.html#terms">Terms and conditions</a><p>© 2026 Nib &amp; Co.</p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
